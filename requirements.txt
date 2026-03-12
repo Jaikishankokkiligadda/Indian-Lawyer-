@@ -1,0 +1,11 @@
+langchain
+openai
+requests
+charset_normalizer
+streamlit
+langchain_community
+langserve
+fastapi
+uvicorn
+sse-starlette
+
